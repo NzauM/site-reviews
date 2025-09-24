@@ -1,9 +1,6 @@
 {
-  "posts": [
-    { "id": 1, "title": "json-server", "author": "typicode" }
-  ],
-  "comments": [
-    { "id": 1, "body": "some comment", "postId": 1 }
-  ],
-  "profile": { "name": "typicode" }
+  "reviews": [
+    { "id": 1, "firstName": "Sarah", "lastName": "Chen", "occupation": "Teacher", "nationality": "Spanish","languageTrained": "Swahili","review": "In just 6 months, I went from basic Swahili to confidently presenting to our East African clients. The personalized approach made all the difference!", "stars":4},
+    { "id": 2, "firstName": "Mercy", "lastName": "Julius", "occupation": "Engineer", "nationality": "American","languageTrained": "Swahili","review": "The flexible scheduling and practical focus helped me land my dream job in Kenya. Couldn't have done it without this expert guidance!", "stars":5}
+  ]
 }
